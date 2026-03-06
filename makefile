@@ -1,3 +1,3 @@
 myip.cgi: myip.c
-	g++ -lfcgi -o myip.cgi myip.c
+	gcc -lfcgi -o myip.cgi myip.c
 
