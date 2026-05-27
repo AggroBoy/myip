@@ -2,7 +2,7 @@
 Description=fCGI script that returns the client IP address
 
 [Service]
-ExecStart=/usr/share/nginx/fcgi/myip.cgi
+ExecStart=/srv/fcgi/myip-fcgi
 Type=simple
 User=www-data
 Restart=always

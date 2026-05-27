@@ -1,3 +1,3 @@
-myip.cgi: myip.c
-	gcc -lfcgi -o myip.cgi myip.c
+myip-fcgi: myip.c
+	gcc myip.c -lfcgi -o myip-fcgi
 
