@@ -3,8 +3,8 @@ Description=fCGI socket for client IP address responder
 
 [Socket]
 ListenStream=/run/fcgi/myip.sock
-SocketUser=http
-SocketGroup=http
+SocketUser=www-data
+SocketGroup=www-data
 SocketMode=0660
 DirectoryMode=0775
 

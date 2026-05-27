@@ -12,6 +12,9 @@ inherited by the FastCGI process. Configure nginx to pass FastCGI requests to:
 unix:/run/fcgi/myip.sock
 ```
 
+The included systemd units assume Debian-style nginx ownership and run the
+service/socket as `www-data`.
+
 Note that the install script assumes your servers look a lot like mine, and
 could easily cause damage if used carelessly. You probably shouldn't use it
 unless you're very sure it meets your needs. It's only a convenience anyway;

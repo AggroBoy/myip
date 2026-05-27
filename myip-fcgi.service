@@ -4,5 +4,5 @@ Description=fCGI script that returns the client IP address
 [Service]
 ExecStart=/usr/share/nginx/fcgi/myip.cgi
 Type=simple
-User=http
+User=www-data
 Restart=always
