@@ -1,0 +1,12 @@
+[Unit]
+Description=fCGI socket for client IP address responder
+
+[Socket]
+ListenStream=/run/fcgi/myip.sock
+SocketUser=http
+SocketGroup=http
+SocketMode=0660
+DirectoryMode=0775
+
+[Install]
+WantedBy=sockets.target
